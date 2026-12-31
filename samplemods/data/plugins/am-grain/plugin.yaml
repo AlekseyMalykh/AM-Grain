@@ -1,0 +1,12 @@
+# Local draft. Confirm the repository slug and publish a release before submission.
+name: AM Grain
+description: Stereo granular effect for Akai MPC Sample with six algorithms, tempo sync and a four-second freeze buffer.
+repo: AlekseyMalykh/AM-Grain
+author: AlekseyMalykh
+install: sd-card
+runs_on: [device]
+audience: [musician]
+hosts: [am-mod]
+status: experimental
+tags: [effect, granular, vst2]
+# README.md documents the Am MOD mixer host. Hardware testing is pending.
